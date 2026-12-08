@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "42", "description": "Dùng ký tự khoảng trắng không ngắt Unicode (NBSP U+00A0) sau dấu hai chấm thay cho dấu cách ASCII.", "text": "Đáp số: 42", "truncated": false}, "source": "own"}
